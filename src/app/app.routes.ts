@@ -5,11 +5,11 @@ import { Page3Component } from "./pages/page3/page3.component";
 
 export const routes: Routes = [
   {
-    path: 'page1',
+    path: 'page-1',
     component: Page1Component
   },
   {
-    path: 'page2',
+    path: 'page-2',
     component: Page2Component
   },
   {
